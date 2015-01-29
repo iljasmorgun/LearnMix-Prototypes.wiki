@@ -1,0 +1,1 @@
+This GitHub repository is used to maintain source code and relevant documentation for the prototypes of conveyors designed for the LearnMix project. LearnMix aims to re-conceptualize e-textbooks as aggregations of professional and user-contributed content available on a wide range of devices, including smart phones, tablets, PCs, and large public displays. 
